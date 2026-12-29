@@ -1,0 +1,8 @@
+{
+  "name": "block-strike-red-end",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node start.mjs"
+  }
+}
